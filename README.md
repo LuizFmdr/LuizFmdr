@@ -15,6 +15,17 @@ My setup is public too: [dotfiles](https://github.com/LuizFmdr/dotfiles) and [Dy
 
 I've contributed small changes to Flutter and Dart packages, including [RxDart](https://github.com/ReactiveX/rxdart/pull/470), [form-validator](https://github.com/themisir/form-validator/pull/13) and [animated-bottom-navigation-bar](https://github.com/LanarsInc/animated-bottom-navigation-bar-flutter/pull/3).
 
+## Metrics
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuizFmdr/LuizFmdr/main/profile-summary-card-output/github_dark/1-repos-per-language.svg">
+  <img alt="Chart of top languages by repository" src="https://raw.githubusercontent.com/LuizFmdr/LuizFmdr/main/profile-summary-card-output/github/1-repos-per-language.svg">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuizFmdr/LuizFmdr/main/profile-summary-card-output/github_dark/4-productive-time.svg">
+  <img alt="Chart of commits by hour of the day" src="https://raw.githubusercontent.com/LuizFmdr/LuizFmdr/main/profile-summary-card-output/github/4-productive-time.svg">
+</picture>
+
 ## Contact
 
 [luiz.fmdr@gmail.com](mailto:luiz.fmdr@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/10795937/luiz)
